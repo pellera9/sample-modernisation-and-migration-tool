@@ -30,10 +30,10 @@ pre-commit = "^3.3.3"
 ruff = "^0.0.282"
 ipykernel = "^6.25.2"
 langchain = "^0.1.14"
-langchain-community = "0.0.31"
+langchain-community = "0.0.38"
 
 [tool.poetry.group.test.dependencies]
-pytest = "^7.0.0"
+pytest = ">=7,<10"
 hypothesis = "^6.87.3"
 
 [tool.ruff]
